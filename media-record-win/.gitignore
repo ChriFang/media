@@ -1,0 +1,11 @@
+build/
+*.mp4
+*.h264
+*.m4v
+*.user
+.vs/
+.cache/
+build-cmake/
+diag_desktop.log
+video_diag.txt
+demo.mp4
