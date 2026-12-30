@@ -74,6 +74,8 @@ cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release \
     -DCMAKE_PREFIX_PATH=/path/to/Qt/6.10.2/gcc_64
 ```
 
+如果系统的 Qt 6 只安装了基础模块、没有 `Multimedia`，CMake 会自动尝试项目目录下的 `.deps/root/usr` 本地回退树；也可以通过 `-DQT_MP4_LOCAL_QT_ROOT=/path/to/qt-root/usr` 指定其它位置。使用本地回退时，构建过程会自动把多媒体后端插件复制到构建目录的 `multimedia/` 下，因此无需手动设置 `QT_PLUGIN_PATH`。本地回退树需要与系统 Qt 6 版本匹配；正式环境仍推荐安装发行版提供的 Qt Multimedia 开发包。
+
 Windows 下可执行文件通常位于 `build\qt-mp4-player.exe`；macOS 下位于 `build/qt-mp4-player.app`。
 
 ## 操作方式
