@@ -1,0 +1,7 @@
+/build*/
+/.deps/
+/.testdata/
+/.qtcreator/
+*.user
+*.autosave
+compile_commands.json
